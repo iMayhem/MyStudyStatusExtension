@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "My Study Status",
+    "version": "1.8", // <-- Updated version
+    "description": "Updates your Discord Rich Presence based on your activity on Careerwill.com or any other website you visit.",
+    "icons": {
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": ["*://*/*"],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ],
+    "host_permissions": [
+        "http://127.0.0.1:9876/"
+    ],
+    "permissions": [
+        "storage"
+    ]
+}
